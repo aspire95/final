@@ -1,0 +1,60 @@
+# =============================
+# Node / NPM
+# =============================
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# =============================
+# Environment files
+# NOTE: .env is intentionally tracked in this repo
+# Remove the line below if you later want to exclude it
+# =============================
+# .env
+
+# =============================
+# Build outputs
+# =============================
+dist/
+build/
+.angular/cache/
+
+# =============================
+# Logs
+# =============================
+logs/
+*.log
+*.log.*
+
+# =============================
+# OS files
+# =============================
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# =============================
+# Editor / IDE
+# =============================
+.vscode/settings.json
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+
+# =============================
+# Testing
+# =============================
+/coverage
+testem.log
+__screenshots__/
+
+# =============================
+# Misc
+# =============================
+.sass-cache/
+/connect.lock
+/libpeerconnection.log
+/typings
